@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms bubble_reentrancy_blocked
+#print axioms bubble_underpaid_rejected
+#print axioms bubble_zero_owner_rejected
+#print axioms bubble_mint_preserves_cap
+#print axioms bubble_mint_conserves_supply_diff
+end LeanVerify
